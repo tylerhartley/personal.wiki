@@ -6,3 +6,4 @@ A personal wiki of code snippets and commands that take a long time to figure ou
 3. Pandas
 4. Numpy
 5. Pelican
+1. HTML/CSS
