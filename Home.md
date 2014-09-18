@@ -1,4 +1,5 @@
-A personal wiki of code snippets and commands that take a long time to figure out but about 60 seconds to forget.
+# Personal Code Wiki
+**A personal wiki of code snippets and commands that take a long time to figure out but about 60 seconds to forget.**
 
 1. [Python](https://github.com/tylerhartley/personal/wiki/Git)
 2. [IPython](https://github.com/tylerhartley/personal/wiki/IPython)
