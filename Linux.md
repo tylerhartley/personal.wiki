@@ -1,6 +1,6 @@
 # Linux bash commands
 
-### Using Screen
+### Using Screen ([source docs](http://manpages.ubuntu.com/manpages/intrepid/man1/screen.1.html))
 To list existing screens, use `screen -ls`
 
 To open a new screen, use `screen -S name_of_screen`
@@ -41,3 +41,6 @@ PyQt4 can be an additional pain. Go here: http://www.riverbankcomputing.co.uk/st
 
 ### PYTHONPATH
 To set the env `PYTHONPATH` variable in Ubuntu, add this line to .bashrc: `export PYTHONPATH=/home/username/path/you/care/about/` with trailing slash
+
+### Update Clock
+`sudo ntpdate pool.ntp.org`
