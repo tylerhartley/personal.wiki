@@ -23,6 +23,7 @@ apt-get install python-setuptools build-essential
 apt-get install python-pip
 easy_install nose
 ```
+And a good blogpost on additional python libraries: http://blog.adamdklein.com/?p=416
 
 ### Getting IPython notebook up and running
 This is by no means a consistently successful workflow. Getting your IPython env up and running is a major pain, but we all know it's worth it.
