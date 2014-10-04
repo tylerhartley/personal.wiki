@@ -1,13 +1,16 @@
 #Git tweaks
 [A good cheatsheet](http://cheat.errtheblog.com/s/git)
 
-#### Clone a specific git branch
-`git clone -b <branch> <remote_repo>` and if you've already cloned a branch and would like to checkout a different branch, `git checkout -t origin/branch-name`
+#### Branching
+To clone a remote branch use `git clone -b <branch> <remote_repo>` 
 
-#### Remove a branch
-To remove locally: `git branch -d the_local_branch`
+To checkout a remote branch, `git checkout -t origin/branch-name`
 
-To remove remotely: `git push origin --delete <branchName>`
+To list all remote branches, use `git branch -a`
+
+To delete a local branch: `git branch -d the_local_branch`
+
+To delete a remote branch: `git push origin --delete <branchName>`
 
 #### Create and maintain a git submodule
 `git submodule add git://github.com/whomsoever/whatever.git` [source](http://stackoverflow.com/questions/5252450/using-someone-elses-repo-as-a-git-submodule-on-github)
