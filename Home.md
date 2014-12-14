@@ -7,5 +7,6 @@
 4. [Numpy](https://github.com/tylerhartley/personal/wiki/Numpy)
 1. [Git](https://github.com/tylerhartley/personal/wiki/Git)
 1. [Linux](https://github.com/tylerhartley/personal/wiki/Linux)
+1. [Bash](https://github.com/tylerhartley/personal/wiki/Bash)
 5. Pelican
 1. HTML/CSS
