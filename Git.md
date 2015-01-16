@@ -12,6 +12,8 @@ To delete a local branch: `git branch -d the_local_branch`
 
 To delete a remote branch: `git push origin --delete <branchName>`
 
+To remove tab-completed branches that have been deleted on origin: `git fetch --prune origin`
+
 #### Create and maintain a git submodule
 `git submodule add git://github.com/whomsoever/whatever.git` [source](http://stackoverflow.com/questions/5252450/using-someone-elses-repo-as-a-git-submodule-on-github)
 
